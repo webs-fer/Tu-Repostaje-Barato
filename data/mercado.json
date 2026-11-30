@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:27:44.627Z",
+  "updated_at": "2026-11-30T19:00:02.689Z",
   "status": "actualizado",
   "sources": {
     "brent": "FRED DCOILBRENTEU CSV (Brent Europe, USD/barril)",
@@ -15,12 +15,12 @@
     "signal_eur_l_3d": -0.0037
   },
   "eurusd": {
-    "latest_date": "2026-11-27",
-    "latest_rate": 1.0957,
-    "previous_date": "2026-11-19",
-    "previous_rate": 1.0992,
-    "change_7d_pct": -0.32,
-    "signal_eur_l_3d": 0.0005
+    "latest_date": "2026-11-30",
+    "latest_rate": 1.0894,
+    "previous_date": "2026-11-20",
+    "previous_rate": 1.099,
+    "change_7d_pct": -0.87,
+    "signal_eur_l_3d": 0.0013
   },
   "geopolitical": {
     "level": "sin datos",
