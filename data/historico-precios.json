@@ -1,33 +1,9 @@
 {
-  "updated_at": "2026-11-30T19:00:02.646Z",
+  "updated_at": "2026-12-02T02:07:49.413Z",
   "source": "API oficial de precios de carburantes del Gobierno de España",
   "scope": "España",
   "note": "Histórico diario para calcular tendencia orientativa en GitHub Pages.",
   "records": [
-    {
-      "date": "2026-08-03",
-      "timestamp": "03/08/2026 12:02:56",
-      "fuels": {
-        "gasolina95": {
-          "count": 10954,
-          "min": 1.244,
-          "avg": 1.711,
-          "median": 1.749,
-          "max": 2.099,
-          "p25": 1.639,
-          "p75": 1.799
-        },
-        "diesel": {
-          "count": 11298,
-          "min": 1.182,
-          "avg": 1.826,
-          "median": 1.864,
-          "max": 2.19,
-          "p25": 1.729,
-          "p75": 1.936
-        }
-      }
-    },
     {
       "date": "2026-08-04",
       "timestamp": "04/08/2026 10:51:22",
@@ -2881,6 +2857,30 @@
           "max": 2.119,
           "p25": 1.639,
           "p75": 1.799
+        }
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "timestamp": "02/12/2026 3:07:25",
+      "fuels": {
+        "gasolina95": {
+          "count": 10987,
+          "min": 1.15,
+          "avg": 1.476,
+          "median": 1.499,
+          "max": 2.099,
+          "p25": 1.399,
+          "p75": 1.555
+        },
+        "diesel": {
+          "count": 11331,
+          "min": 1.379,
+          "avg": 1.708,
+          "median": 1.735,
+          "max": 2.119,
+          "p25": 1.629,
+          "p75": 1.789
         }
       }
     }
